@@ -1631,8 +1631,12 @@ progress + span {
         border-radius: unset !important;
     }
 }
+.dialogBackdrop,
 .dialogBackdropOpened {
     opacity: 0.66;
+    transition: none !important;
+    animation: none !important;
+    will-change: opacity;
 }
 .imageEditor-dropZone,
 .lyricsEditor-dropZone,
